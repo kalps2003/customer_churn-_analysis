@@ -1,0 +1,27 @@
+# Customer Churn Analysis
+
+## Project Overview
+This project analyzes customer churn data to identify factors affecting customer retention.
+
+## Tools Used
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- SQL
+
+## Key Insights
+- Month-to-month customers churn more
+- High monthly charges increase churn
+- New customers churn more
+
+## Business Recommendations
+- Offer long-term contract discounts
+- Improve customer onboarding
+- Reduce pricing for high charges
+
+## Dataset
+Telco Customer Churn Dataset
+
+## Author
+Kalpana Devi
